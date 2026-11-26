@@ -7,18 +7,16 @@ const projectsData = [
     duration: "Jul 2023 – Nov 2023",
     // REVISED: summary tightened to a concise 2-sentence purpose + impact style
     summary:
-      "A full-stack e-commerce platform for browsing, purchasing, and managing books, built with React, Node.js, and Express. Custom RESTful APIs and JWT-secured authentication improved data retrieval speed by ~30% while keeping every transaction safe.",
+      "A full-stack e-commerce platform for browsing, purchasing, and managing books, built with React, Node.js, and Express. The app uses REST APIs and JWT authentication.",
     highlights: [
-      "Designed RESTful APIs for frontend–backend communication, improving data retrieval speed by ~30%.",
+      "Designed REST APIs for frontend and backend communication.",
       "Integrated MongoDB for robust handling of user accounts, inventory and transactions.",
       "Built secure auth & authorization workflows using JWT and bcrypt.",
       "Optimized UI/UX for cross-device compatibility with a modern, responsive interface.",
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "bcrypt"],
-    // TODO: add live demo URL, GitHub repo URL, screenshots, and an
-    // architecture diagram once available.
     liveUrl: "",
-    repoUrl: "",
+    repoUrl: "https://github.com/chayakiranch/bookstore",
     architectureImage: "",
   },
   {
@@ -53,7 +51,7 @@ const projectsData = [
     summary:
       "A cloud cost-management platform that turns raw AWS billing and performance data into a live, interactive dashboard. It delivers real-time cost forecasting, resource monitoring, and automated savings recommendations straight from a user's own AWS account.",
     highlights: [
-      "Built an Express backend integrating 5 AWS SDK v3 clients (Cost Explorer, CloudWatch, EC2, RDS, S3, Lambda) to pull live billing, performance, and resource-inventory data on demand.",
+      "Built an Express backend integrating six AWS services through the AWS SDK v3 (Cost Explorer, CloudWatch, EC2, RDS, S3, Lambda) to pull live billing, performance, and resource-inventory data on demand.",
       "Implemented monthly/daily cost breakdowns, multi-window cost forecasting, and a service-level spend table with interactive trend and donut charts (Chart.js).",
       "Designed a CloudWatch performance tab surfacing per-instance CPU/utilization metrics with sparkline and heat-map visualizations.",
       "Built a rule-based recommendation engine that flags idle EC2 instances, high-CPU load, cost spikes, missing S3 lifecycle policies, and Reserved Instance / Savings Plan opportunities.",
@@ -74,7 +72,7 @@ const projectsData = [
     // Blogging System are unaffected.
     caseStudy: {
       overview:
-        "AWS Billing Dashboard consolidates the AWS Billing Console's scattered views into a single interactive dashboard. A React + Vite frontend pairs with an Express backend that calls the AWS SDK directly, so account credentials never touch a third-party service. Every tab works out of the box in Demo mode with realistic mock data, and switches to live data the moment an AWS account is connected.",
+        "AWS Billing Dashboard consolidates the AWS Billing Console's scattered views into a single interactive dashboard. A React + Vite frontend pairs with an Express backend that calls the AWS SDK directly, and the hosted Express backend handles credentials in Live mode. Every tab works out of the box in Demo mode with realistic mock data, and switches to live data the moment an AWS account is connected.",
       problem: {
         intro:
           "Checking AWS spend day-to-day means navigating Cost Explorer, CloudWatch, and several service consoles separately, each with its own UI and level of detail.",
@@ -100,7 +98,7 @@ const projectsData = [
           "React + Vite frontend (deployed on Vercel) never talks to AWS directly.",
           "Express backend (deployed on Render) builds a fresh AWS SDK v3 client per request.",
           "AWS SDK v3 calls Cost Explorer, CloudWatch, EC2, RDS, S3, and Lambda directly.",
-          "All IAM access is scoped strictly read-only — no write, create, or delete permissions anywhere in the app.",
+          "Use an IAM identity with only the read permissions required by the dashboard.",
         ],
       },
       keyFeatures: {

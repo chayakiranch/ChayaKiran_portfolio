@@ -1,13 +1,10 @@
 <div align="center">
 
-<!-- TODO: Add a hero banner image here, ~1200x400px, dark background matching site theme (#0b1220), teal accent (#4FD1C5). Save as public/banner.png and reference below. -->
-<!-- <img src="./public/banner.png" alt="Chaya Kiran — Developer Portfolio banner" width="100%" /> -->
-
 # 🌐 Chaya Kiran — Developer Portfolio
 
 **A modern, animated personal portfolio built with React, Vite, and Tailwind CSS**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-4FD1C5?style=for-the-badge&logo=vercel&logoColor=0b1220)](https://chaya-kiran-portfolio.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4FD1C5?style=for-the-badge&logo=vercel&logoColor=0b1220)](https://chayakiran.vercel.app/)
 [![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -19,7 +16,7 @@
 
 ## ✨ Overview
 
-This portfolio represents my journey as a Computer Science Engineering student specializing in Cloud and Edge Computing. It showcases my work in cloud-based applications, full-stack web development, cloud cost optimization, interactive dashboards, and modern software engineering projects.
+This portfolio represents my journey as a Computer Science Engineering graduate specializing in Cloud and Edge Computing. It showcases my work in cloud-based applications, full-stack web development, cloud cost optimization, interactive dashboards, and modern software engineering projects.
 
 Built with React, Vite, and Tailwind CSS, the portfolio features a responsive dark-themed interface with an animated node-network background, glassmorphism components, smooth animations, and a fully data-driven architecture. It is designed to provide recruiters, collaborators, and visitors with a fast, engaging, and professional experience while making it easy to maintain and expand.
 <br/>
@@ -31,13 +28,11 @@ Built with React, Vite, and Tailwind CSS, the portfolio features a responsive da
 - **Fully data-driven** — projects, experience, education, skills, and certifications are all plain JS objects in `src/data/`, so new content never requires touching a component
 - **Dedicated detail pages** — Experience and Projects each get their own routed detail view instead of cramming everything onto one page
 - **Certificate lightbox viewer** — zoom + download on the Certifications gallery, not just static thumbnails
-- **Built for recruiters** — resume inline preview + download, sticky in-page navigation on long content, scroll-restoration between routes
+- **Built for recruiters** — résumé overview and download controls, sticky in-page navigation on long content, scroll-restoration between routes
 
 <br/>
 
 ## 🖼️ Screenshots
-
-<!-- TODO: Replace with real screenshots. Suggested size: 1280x800px (or 2x for retina), saved under public/screenshots/. Capture via browser devtools "Capture full size screenshot" on each route. -->
 
 | Home | About |
 |---|---|
@@ -50,14 +45,6 @@ Built with React, Vite, and Tailwind CSS, the portfolio features a responsive da
 | Contact |
 |---|
 | ![Contact](./public/screenshots/contact.png) |
-
-<br/>
-
-## 🎬 Demo
-
-<!-- TODO: Record a 15–30s screen capture (ScreenToGif, Kap, or Loom → export as GIF) showing navigation, smooth scrolling, hover effects, and the resume preview. Keep under ~8MB for GitHub rendering. Save as public/demo.gif. -->
-
-![Demo](./public/demo.gif)
 
 <br/>
 
@@ -80,7 +67,7 @@ Built with React, Vite, and Tailwind CSS, the portfolio features a responsive da
 - Grouped certificate gallery with a full-size lightbox viewer (zoom + download)
 
 **Resume**
-- Inline preview + download, with an animated network-pattern card background
+- Résumé overview and download controls
 
 **Architecture & Performance**
 - Reusable, data-driven architecture — content lives in `src/data/*.js`
@@ -90,14 +77,14 @@ Built with React, Vite, and Tailwind CSS, the portfolio features a responsive da
 
 ## 🚀 Live Demo
 
-**[chaya-kiran-portfolio.vercel.app →](https://chaya-kiran-portfolio.vercel.app/)**
+**[chayakiran.vercel.app →](https://chayakiran.vercel.app/)**
 
 <br/>
 
 ## 📌 Featured Projects
 
 **Online Book Store** — Full-stack e-commerce platform with RESTful APIs, MongoDB, and JWT-based auth, focused on load efficiency and responsiveness.
-`React.js · Node.js · Express.js · MongoDB`
+`React.js · Node.js · Express.js · MongoDB` · [Frontend repository](https://github.com/chayakiranch/bookstore)
 
 **Online Blogging System** — Full-featured blogging platform with user registration, post creation, and commenting, built on Django with an MVC architecture.
 `Django · PostgreSQL · Bootstrap`
@@ -156,7 +143,7 @@ src/
 ## ⚙️ Getting Started
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 20+
 - npm
 
 ### Installation
@@ -167,7 +154,7 @@ git clone https://github.com/chayakiranch/ChayaKiran_portfolio.git
 cd ChayaKiran_portfolio
 
 # Install dependencies
-npm install
+npm ci
 
 # Start the dev server
 npm run dev
@@ -236,7 +223,7 @@ Feel free to connect with me for collaboration, opportunities, or feedback.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaya-kiran-chintakula/)
 [![Email](https://img.shields.io/badge/Email-4FD1C5?style=flat-square&logo=gmail&logoColor=0b1220)](mailto:chayakiranch@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0b1220?style=flat-square&logo=vercel&logoColor=4FD1C5)](https://chaya-kiran-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b1220?style=flat-square&logo=vercel&logoColor=4FD1C5)](https://chayakiran.vercel.app/)
 
 <br/>
 

@@ -6,7 +6,7 @@ const profile = {
   location: "Vijayawada, India", // FIXED: "Vijayawada, Andhra Pradesh, India" -> "Vijayawada, India" (Task 8)
   // REMOVED: phone field deleted per request (mobile number removed from whole project)
   email: "chayakiranch@gmail.com",
-  resumeFile: "/resume/Chaya_Kiran_Resume.pdf",
+  resumeFile: "/projects/resume/Chaya_Kiran_Resume.pdf",
   resumeLastUpdated: "April 20, 2026", // NEW: shown on the Resume page — update this whenever you upload a new resumeFile
   // FIXED: "student" -> "graduate" (Task 2)
   objective:
